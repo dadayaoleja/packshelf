@@ -1,0 +1,7 @@
+[workspace]
+members = ["apps/packshelf"]
+resolver = "3"
+
+[profile.release]
+strip = true
+lto = "thin"
