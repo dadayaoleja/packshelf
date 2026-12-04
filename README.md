@@ -2,6 +2,8 @@
 
 Офлайн-менеджер ресурспаков Minecraft Java Edition для Windows. Импортирует ZIP, показывает текстуры, модели, звуки и конфиги, сохраняет порядок библиотеки и изменения в скачиваемом архиве.
 
+![Скриншот PackShelf](docs/screenshot.png)
+
 ## Сборка
 
 Нужны Windows x64, Rust stable (MSVC), Microsoft C++ Build Tools, WebView2 Runtime и Node.js для тестов.
